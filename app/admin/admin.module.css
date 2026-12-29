@@ -99,6 +99,31 @@
 }
 
 .control select { cursor: pointer; }
+
+.passwordField { position: relative; }
+.passwordField input { padding-inline-end: 50px; }
+.passwordField input::-ms-reveal { display: none; }
+
+.passwordToggle {
+  position: absolute;
+  inset-block-start: 50%;
+  inset-inline-end: 1px;
+  translate: 0 -50%;
+  display: grid;
+  place-items: center;
+  inline-size: 44px;
+  block-size: 44px;
+  padding: 0;
+  border: 0;
+  border-radius: 7px;
+  background: transparent;
+  color: var(--muted);
+  cursor: pointer;
+}
+
+.passwordToggle:hover { background: var(--brand-light); color: var(--brand-dark); }
+.passwordToggle:focus-visible { outline-offset: -2px; }
+
 .employeeList { margin: 0; padding: 0; list-style: none; }
 .directoryColumns { display: none; }
 
