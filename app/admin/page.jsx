@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { hasAdminSession } from '../../lib/admin-session.mjs';
 import { getEmployeeStorage, readEmployeeDirectory } from '../../lib/employee-store.mjs';
 import { logOut } from './actions';
@@ -22,6 +23,7 @@ export default async function AdminPage({ searchParams }) {
       <header className={styles.header}>
         <div className={`${styles.shell} ${styles.headerInner}`}>
           <div className={styles.brand}>
+            <Image className="brand-logo" src="/favicon.jpg" alt="" width={40} height={40} loading="eager" unoptimized />
             <span className="brand-name" lang="en">Nineties</span>
             <span className="brand-division">แอดมิน</span>
           </div>

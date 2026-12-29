@@ -64,6 +64,11 @@ button, input, textarea { font: inherit; }
   min-block-size: 60px;
 }
 
+.brand-logo {
+  flex: none;
+  border-radius: 50%;
+}
+
 .brand-name {
   display: inline-flex;
   align-items: baseline;
@@ -501,7 +506,7 @@ noscript .form-message { margin-block-start: 12px; }
 }
 
 @media (prefers-reduced-motion: no-preference) {
-  .brand-name { animation: fade-rise 440ms var(--ease-enter) backwards; }
+  .brand-logo, .brand-name { animation: fade-rise 440ms var(--ease-enter) backwards; }
   .brand-division { animation: fade-in 420ms var(--ease-enter) 90ms backwards; }
 
   .intro { animation: hero-in 640ms var(--ease-enter) backwards; }

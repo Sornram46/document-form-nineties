@@ -1,3 +1,4 @@
+import Image from 'next/image';
 import { connection } from 'next/server';
 import EmployeeForm from './employee-form';
 import { getEmployeeStorage } from '../lib/employee-store.mjs';
@@ -10,6 +11,7 @@ export default async function Home() {
       <a className="skip-link" href="#main-content">ข้ามไปยังเนื้อหา</a>
       <header className="site-header">
         <div className="container brand">
+          <Image className="brand-logo" src="/favicon.jpg" alt="" width={40} height={40} loading="eager" unoptimized />
           <span className="brand-name" lang="en">Nineties</span>
           <span className="brand-division">งานบุคคล</span>
         </div>
