@@ -1,0 +1,22 @@
+{
+  "name": "electronic-form",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "dev": "next dev --hostname 127.0.0.1",
+    "build": "next build",
+    "start": "next start --hostname 127.0.0.1"
+  },
+  "dependencies": {
+    "@fontsource-variable/noto-sans-thai": "6.0.0",
+    "jose": "6.3.1",
+    "next": "16.5.3",
+    "postgres": "3.4.11",
+    "react": "19.3.1",
+    "react-dom": "19.3.1"
+  }
+}
